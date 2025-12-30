@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form Đăng Ký Thành Viên Nhóm</title>
+  <style>
+body{
+  margin:0;
+  font-family:"Times New Roman", Times, serif;
+  background:#ffffff;
+  color:#000;
+}
+.container{
+  width:min(820px, 92vw);
+  margin:36px auto;
+}
+h1{
+  text-align:center;
+  font-size:34px;
+  margin:8px 0 22px 0;
+  font-weight:700;
+}
+form{
+  display:grid;
+  grid-template-columns: 230px 380px;
+  gap:14px 16px;
+  justify-content:center;
+  align-items:center;
+}
+label{
+  font-size:20px;
+  font-weight:700;
+  text-align:right;
+}
+input, select, textarea, button{
+  font-family:inherit;
+  font-size:18px;
+}
+input, select, textarea{
+  padding:6px 8px;
+  border:1px solid #777;
+  border-radius:2px;
+  background:#fff;
+}
+textarea{
+  height:90px;
+  resize:vertical;
+}
+.small{width:120px;}
+.medium{width:220px;}
+.full{width:340px;}
+.inline{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.inline label{
+  font-weight:400;
+  font-size:18px;
+  text-align:left;
+}
+.actions{
+  grid-column:1/-1;
+  text-align:center;
+  margin-top:6px;
+}
+button{
+  padding:6px 14px;
+  border:1px solid #777;
+  background:#efefef;
+  border-radius:2px;
+  cursor:pointer;
+}
+@media (max-width:640px){
+  form{grid-template-columns:1fr; justify-content:stretch;}
+  label{text-align:left;}
+  .full,.medium{width:100%;}
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Form Đăng Ký Thành Viên Nhóm</h1>
+    
+<form>
+  <label for="hoten5">Họ và tên:</label>
+  <input id="hoten5" type="text" class="full" required>
+
+  <label for="ngaysinh5">Ngày sinh:</label>
+  <input id="ngaysinh5" type="date" class="medium">
+
+  <label>Giới tính:</label>
+  <div class="inline">
+    <input id="nam5" type="radio" name="gioitinh5" value="Nam">
+    <label for="nam5">Nam</label>
+    <input id="nu5" type="radio" name="gioitinh5" value="Nữ">
+    <label for="nu5">Nữ</label>
+  </div>
+
+  <label for="sdt5">Số điện thoại:</label>
+  <input id="sdt5" type="tel" class="full">
+
+  <label for="email5">Email:</label>
+  <input id="email5" type="email" class="full">
+
+  <label for="diachi5">Địa chỉ:</label>
+  <textarea id="diachi5" class="full"></textarea>
+
+  <label for="vaitro5">Vai trò trong nhóm:</label>
+  <select id="vaitro5" class="medium">
+    <option selected>Thành viên</option>
+    <option>Cộng tác viên</option>
+    <option>Quản trị viên</option>
+  </select>
+
+  <label for="sothich5">Sở thích:</label>
+  <input id="sothich5" type="text" class="full">
+
+  <label for="kynang5">Kỹ năng:</label>
+  <textarea id="kynang5" class="full"></textarea>
+
+  <label>Thời gian rảnh:</label>
+  <div class="inline">
+    <input id="sang5" type="checkbox" name="thoigian5" value="Sáng">
+    <label for="sang5">Sáng</label>
+    <input id="chieu5" type="checkbox" name="thoigian5" value="Chiều">
+    <label for="chieu5">Chiều</label>
+    <input id="toi5" type="checkbox" name="thoigian5" value="Tối">
+    <label for="toi5">Tối</label>
+  </div>
+
+  <label for="lydo5">Lý do tham gia nhóm:</label>
+  <textarea id="lydo5" class="full"></textarea>
+
+  <label for="mau5">Màu yêu thích:</label>
+  <input id="mau5" type="color" class="small" value="#000000">
+
+  <label>Đăng ký nhận bản tin:</label>
+  <div class="inline">
+    <input id="bantin5" type="checkbox" name="bantin5" value="Có">
+    <label for="bantin5">Có</label>
+  </div>
+
+  <label>Nhận thông báo qua email:</label>
+  <div class="inline">
+    <input id="emailtb5" type="radio" name="thongbao5" value="Email" checked>
+    <label for="emailtb5">Email</label>
+    <input id="smstb5" type="radio" name="thongbao5" value="SMS">
+    <label for="smstb5">SMS</label>
+  </div>
+
+  <div class="actions">
+    <button type="submit">Đăng ký thành viên</button>
+  </div>
+</form>
+
+  </div>
+</body>
+</html>

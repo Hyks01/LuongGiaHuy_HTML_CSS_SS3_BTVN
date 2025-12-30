@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form Đặt Lịch Tư Vấn Học Tập</title>
+  <style>
+body{
+  margin:0;
+  font-family:"Times New Roman", Times, serif;
+  background:#ffffff;
+  color:#000;
+}
+.container{
+  width:min(820px, 92vw);
+  margin:36px auto;
+}
+h1{
+  text-align:center;
+  font-size:34px;
+  margin:8px 0 22px 0;
+  font-weight:700;
+}
+form{
+  display:grid;
+  grid-template-columns: 190px 340px;
+  gap:14px 16px;
+  justify-content:center;
+  align-items:center;
+}
+label{
+  font-size:20px;
+  font-weight:700;
+  text-align:right;
+}
+input, select, textarea, button{
+  font-family:inherit;
+  font-size:18px;
+}
+input, select, textarea{
+  padding:6px 8px;
+  border:1px solid #777;
+  border-radius:2px;
+  background:#fff;
+}
+textarea{
+  height:90px;
+  resize:vertical;
+}
+.small{width:120px;}
+.medium{width:220px;}
+.full{width:340px;}
+.inline{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.inline label{
+  font-weight:400;
+  font-size:18px;
+  text-align:left;
+}
+.actions{
+  grid-column:1/-1;
+  text-align:center;
+  margin-top:6px;
+}
+button{
+  padding:6px 14px;
+  border:1px solid #777;
+  background:#efefef;
+  border-radius:2px;
+  cursor:pointer;
+}
+@media (max-width:640px){
+  form{grid-template-columns:1fr; justify-content:stretch;}
+  label{text-align:left;}
+  .full,.medium{width:100%;}
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Form Đặt Lịch Tư Vấn Học Tập</h1>
+    
+<form>
+  <label for="hoten">Họ và tên:</label>
+  <input id="hoten" type="text" class="full" required>
+
+  <label for="ngaygio">Chọn ngày giờ:</label>
+  <input id="ngaygio" type="datetime-local" class="full" required>
+
+  <label for="dichvu">Loại dịch vụ:</label>
+  <select id="dichvu" class="medium">
+    <option selected>Tư vấn học tập</option>
+    <option>Hướng nghiệp</option>
+  </select>
+
+  <label for="ghichu">Ghi chú:</label>
+  <textarea id="ghichu" class="full"></textarea>
+
+  <div class="actions">
+    <button type="submit">Đặt lịch</button>
+  </div>
+</form>
+
+  </div>
+</body>
+</html>

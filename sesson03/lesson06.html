@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng Ký Hội Viên</title>
+  <style>
+body{
+  margin:0;
+  font-family:"Times New Roman", Times, serif;
+  background:#ffffff;
+  color:#000;
+}
+.container{
+  width:min(820px, 92vw);
+  margin:36px auto;
+}
+h1{
+  text-align:center;
+  font-size:34px;
+  margin:8px 0 22px 0;
+  font-weight:700;
+}
+form{
+  display:grid;
+  grid-template-columns: 260px 420px;
+  gap:14px 16px;
+  justify-content:center;
+  align-items:center;
+}
+label{
+  font-size:20px;
+  font-weight:700;
+  text-align:right;
+}
+input, select, textarea, button{
+  font-family:inherit;
+  font-size:18px;
+}
+input, select, textarea{
+  padding:6px 8px;
+  border:1px solid #777;
+  border-radius:2px;
+  background:#fff;
+}
+textarea{
+  height:90px;
+  resize:vertical;
+}
+.small{width:120px;}
+.medium{width:220px;}
+.full{width:340px;}
+.inline{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.inline label{
+  font-weight:400;
+  font-size:18px;
+  text-align:left;
+}
+.actions{
+  grid-column:1/-1;
+  text-align:center;
+  margin-top:6px;
+}
+button{
+  padding:6px 14px;
+  border:1px solid #777;
+  background:#efefef;
+  border-radius:2px;
+  cursor:pointer;
+}
+@media (max-width:640px){
+  form{grid-template-columns:1fr; justify-content:stretch;}
+  label{text-align:left;}
+  .full,.medium{width:100%;}
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Đăng Ký Hội Viên</h1>
+    
+<form>
+  <label for="hoten6">Họ và tên:</label>
+  <input id="hoten6" type="text" class="full" required>
+
+  <label for="ngaysinh6">Ngày sinh:</label>
+  <input id="ngaysinh6" type="date" class="medium">
+
+  <label>Giới tính:</label>
+  <div class="inline">
+    <input id="nam6" type="radio" name="gioitinh6" value="Nam">
+    <label for="nam6">Nam</label>
+    <input id="nu6" type="radio" name="gioitinh6" value="Nữ">
+    <label for="nu6">Nữ</label>
+  </div>
+
+  <label for="sdt6">Số điện thoại:</label>
+  <input id="sdt6" type="tel" class="full">
+
+  <label for="email6">Email:</label>
+  <input id="email6" type="email" class="full">
+
+  <label for="tencty6">Tên công ty:</label>
+  <input id="tencty6" type="text" class="full">
+
+  <label for="vaitrocty6">Vai trò trong công ty:</label>
+  <select id="vaitrocty6" class="medium">
+    <option selected>Giám đốc điều hành (CEO)</option>
+    <option>Giám đốc công nghệ (CTO)</option>
+    <option>Quản lý</option>
+    <option>Nhân viên</option>
+  </select>
+
+  <label for="quymo6">Quy mô công ty:</label>
+  <select id="quymo6" class="medium">
+    <option selected>Doanh nghiệp nhỏ</option>
+    <option>Doanh nghiệp vừa</option>
+    <option>Doanh nghiệp lớn</option>
+  </select>
+
+  <label for="nganhnghe6">Ngành nghề công ty:</label>
+  <input id="nganhnghe6" type="text" class="full">
+
+  <label for="lydo6">Lý do tham gia câu lạc bộ:</label>
+  <textarea id="lydo6" class="full"></textarea>
+
+  <label for="kinhnghiem6">Kinh nghiệm lãnh đạo:</label>
+  <textarea id="kinhnghiem6" class="full"></textarea>
+
+  <label for="muctieu6">Mục tiêu khi tham gia câu lạc bộ:</label>
+  <textarea id="muctieu6" class="full"></textarea>
+
+  <label>Chương trình sự kiện mong muốn tham gia:</label>
+  <div class="inline">
+    <input id="net6" type="checkbox" name="sukien6" value="Networking">
+    <label for="net6">Networking</label>
+    <input id="work6" type="checkbox" name="sukien6" value="Workshops">
+    <label for="work6">Workshops</label>
+    <input id="hoithao6" type="checkbox" name="sukien6" value="Hội thảo">
+    <label for="hoithao6">Hội thảo</label>
+  </div>
+
+  <label>Đăng ký nhận bản tin:</label>
+  <div class="inline">
+    <input id="bantin6" type="checkbox" name="bantin6" value="Có">
+    <label for="bantin6">Có</label>
+  </div>
+
+  <div class="actions">
+    <button type="submit">Đăng ký hội viên</button>
+  </div>
+</form>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<mxfile host="app.diagrams.net" modified="2025-12-30T00:13:27Z" agent="ChatGPT" version="24.7.12" type="device">
+  <diagram id="3277d375-53a" name="Page-1">
+    <mxGraphModel dx="1200" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+    <mxCell id="frame" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;strokeWidth=3;" vertex="1" parent="1">
+      <mxGeometry x="60" y="70" width="1280" height="620" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="center" value="Hệ thống kiến thức&lt;br/&gt;Mindmap" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=3;fontSize=22;fontStyle=1;fillColor=#eef2ff;strokeColor=#4f46e5;" vertex="1" parent="1">
+      <mxGeometry x="540" y="330" width="320" height="130" as="geometry"/>
+    </mxCell>
+
+
+    <mxCell id="mt" value="1. Mục tiêu" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=3;fontSize=20;fontStyle=1;fillColor=#ecfeff;strokeColor=#0891b2;" vertex="1" parent="1">
+      <mxGeometry x="160" y="150" width="280" height="100" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="mtc" value="Hiểu được tổng quan&lt;br/&gt;đến chi tiết&lt;br/&gt;của buổi học" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=3;fontSize=18;fillColor=#f0fdfa;strokeColor=#0d9488;" vertex="1" parent="1">
+      <mxGeometry x="150" y="360" width="300" height="170" as="geometry"/>
+    </mxCell>
+
+
+    <mxCell id="md" value="2. Mô tả" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=3;fontSize=20;fontStyle=1;fillColor=#fff7ed;strokeColor=#d97706;" vertex="1" parent="1">
+      <mxGeometry x="980" y="150" width="280" height="100" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="md1" value="Sinh viên thực hiện tự hệ thống lại kiến thức của session&lt;br/&gt;bằng hệ thống mindmap.&lt;br/&gt;Sinh viên có thể dùng các công cụ hệ thống kiến thức&lt;br/&gt;(Xmind, ...)." style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=3;fontSize=16;fillColor=#fffbeb;strokeColor=#ca8a04;" vertex="1" parent="1">
+      <mxGeometry x="900" y="350" width="440" height="200" as="geometry"/>
+    </mxCell>
+
+
+    <mxCell id="e1" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=1;curved=1;html=1;endArrow=block;endFill=1;strokeColor=#1d4ed8;strokeWidth=4;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="center" target="mt">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="e2" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=1;curved=1;html=1;endArrow=block;endFill=1;strokeColor=#1d4ed8;strokeWidth=4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="mt" target="mtc">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="e3" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=1;curved=1;html=1;endArrow=block;endFill=1;strokeColor=#1d4ed8;strokeWidth=4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="center" target="md">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="e4" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=1;curved=1;html=1;endArrow=block;endFill=1;strokeColor=#1d4ed8;strokeWidth=4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="md" target="md1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

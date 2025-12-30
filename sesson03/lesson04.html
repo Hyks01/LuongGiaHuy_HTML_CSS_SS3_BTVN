@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form Thu Thập Thông Tin Căn Cước Công Dân</title>
+  <style>
+body{
+  margin:0;
+  font-family:"Times New Roman", Times, serif;
+  background:#ffffff;
+  color:#000;
+}
+.container{
+  width:min(820px, 92vw);
+  margin:36px auto;
+}
+h1{
+  text-align:center;
+  font-size:34px;
+  margin:8px 0 22px 0;
+  font-weight:700;
+}
+form{
+  display:grid;
+  grid-template-columns: 230px 380px;
+  gap:14px 16px;
+  justify-content:center;
+  align-items:center;
+}
+label{
+  font-size:20px;
+  font-weight:700;
+  text-align:right;
+}
+input, select, textarea, button{
+  font-family:inherit;
+  font-size:18px;
+}
+input, select, textarea{
+  padding:6px 8px;
+  border:1px solid #777;
+  border-radius:2px;
+  background:#fff;
+}
+textarea{
+  height:90px;
+  resize:vertical;
+}
+.small{width:120px;}
+.medium{width:220px;}
+.full{width:340px;}
+.inline{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.inline label{
+  font-weight:400;
+  font-size:18px;
+  text-align:left;
+}
+.actions{
+  grid-column:1/-1;
+  text-align:center;
+  margin-top:6px;
+}
+button{
+  padding:6px 14px;
+  border:1px solid #777;
+  background:#efefef;
+  border-radius:2px;
+  cursor:pointer;
+}
+@media (max-width:640px){
+  form{grid-template-columns:1fr; justify-content:stretch;}
+  label{text-align:left;}
+  .full,.medium{width:100%;}
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Form Thu Thập Thông Tin Căn Cước Công Dân</h1>
+    
+<form>
+  <label for="hoten4">Họ và tên:</label>
+  <input id="hoten4" type="text" class="full" required>
+
+  <label for="ngaysinh4">Ngày sinh:</label>
+  <input id="ngaysinh4" type="date" class="medium">
+
+  <label>Giới tính:</label>
+  <div class="inline">
+    <input id="nam4" type="radio" name="gioitinh4" value="Nam">
+    <label for="nam4">Nam</label>
+    <input id="nu4" type="radio" name="gioitinh4" value="Nữ">
+    <label for="nu4">Nữ</label>
+  </div>
+
+  <label for="cccd4">Số căn cước công dân:</label>
+  <input id="cccd4" type="text" class="full">
+
+  <label for="ngaycap4">Ngày cấp:</label>
+  <input id="ngaycap4" type="date" class="medium">
+
+  <label for="noicap4">Nơi cấp:</label>
+  <input id="noicap4" type="text" class="full">
+
+  <label for="sdt4">Số điện thoại:</label>
+  <input id="sdt4" type="tel" class="full">
+
+  <label for="email4">Email:</label>
+  <input id="email4" type="email" class="full">
+
+  <label for="thuongtru4">Địa chỉ thường trú:</label>
+  <textarea id="thuongtru4" class="full"></textarea>
+
+  <label for="tamtru4">Địa chỉ tạm trú:</label>
+  <textarea id="tamtru4" class="full"></textarea>
+
+  <label>Loại căn cước công dân:</label>
+  <div class="inline">
+    <input id="moi4" type="radio" name="loaicccd" value="Mới">
+    <label for="moi4">Căn cước công dân mới</label>
+    <input id="cu4" type="radio" name="loaicccd" value="Cũ">
+    <label for="cu4">Căn cước công dân cũ</label>
+  </div>
+
+  <label for="dantoc4">Dân tộc:</label>
+  <input id="dantoc4" type="text" class="full">
+
+  <label for="tongiao4">Tôn giáo:</label>
+  <input id="tongiao4" type="text" class="full">
+
+  <label for="quoctich4">Quốc tịch:</label>
+  <input id="quoctich4" type="text" class="medium" value="Việt Nam">
+
+  <label for="hotencha4">Họ tên cha/mẹ:</label>
+  <input id="hotencha4" type="text" class="full">
+
+  <label for="socmnd4">Số CMND/CCCD của cha/mẹ:</label>
+  <input id="socmnd4" type="text" class="full">
+
+  <label for="tinh4">Tỉnh/Thành phố:</label>
+  <select id="tinh4" class="medium">
+    <option selected>Chọn Tỉnh/Thành phố</option>
+    <option>Hà Nội</option>
+    <option>TP. Hồ Chí Minh</option>
+    <option>Đà Nẵng</option>
+    <option>Hải Phòng</option>
+    <option>Cần Thơ</option>
+  </select>
+
+  <div class="actions">
+    <button type="submit">Gửi thông tin</button>
+  </div>
+</form>
+
+  </div>
+</body>
+</html>
